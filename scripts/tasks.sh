@@ -41,8 +41,8 @@ run_lefthook() {
 
 # Tools mise does not have on PATH fall back to `go run pkg@version`, so a
 # contributor without mise can still run every task.
-GOVULNCHECK_VERSION="${GOVULNCHECK_VERSION:-v1.10.0}"
-PKGSITE_VERSION="${PKGSITE_VERSION:-v0.7.0}"
+GOVULNCHECK_VERSION="${GOVULNCHECK_VERSION:-v1.11.0}"
+PKGSITE_VERSION="${PKGSITE_VERSION:-v0.8.0}"
 DOCS_ADDR="${DOCS_ADDR:-localhost:6060}"
 
 run_govulncheck() {
